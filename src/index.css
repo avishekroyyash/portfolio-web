@@ -1,0 +1,105 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface-variant: #e0e3de;
+  --color-on-tertiary-fixed-variant: #594311;
+  --color-on-error-container: #93000a;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-secondary-container: #696156;
+  --color-surface-container: #ecefe9;
+  --color-on-surface-variant: #414942;
+  --color-outline: #717971;
+  --color-primary-fixed: #b9efc5;
+  --color-primary: #316342;
+  --color-on-tertiary: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-surface: #191d19;
+  --color-inverse-surface: #2d312e;
+  --color-tertiary: #6d5622;
+  --color-on-primary: #ffffff;
+  --color-surface-container-low: #f1f5ef;
+  --color-background: #f7faf4;
+  --color-surface-container-highest: #e0e3de;
+  --color-on-secondary-fixed: #201b12;
+  --color-on-primary-fixed: #00210e;
+  --color-secondary-fixed: #ece1d3;
+  --color-primary-container: #4a7c59;
+  --color-surface-dim: #d8dbd5;
+  --color-primary-fixed-dim: #9dd3aa;
+  --color-secondary-container: #e9ded0;
+  --color-surface-bright: #f7faf4;
+  --color-secondary: #655d52;
+  --color-inverse-on-surface: #eff2ec;
+  --color-tertiary-container: #886e38;
+  --color-tertiary-fixed-dim: #e2c284;
+  --color-on-error: #ffffff;
+  --color-on-tertiary-container: #fff6ed;
+  --color-on-primary-container: #e1ffe5;
+  --color-inverse-primary: #9dd3aa;
+  --color-on-secondary: #ffffff;
+  --color-surface-tint: #376847;
+  --color-secondary-fixed-dim: #d0c5b8;
+  --color-on-primary-fixed-variant: #1e5031;
+  --color-surface: #f7faf4;
+  --color-tertiary-fixed: #ffdea0;
+  --color-on-tertiary-fixed: #261a00;
+  --color-surface-container-high: #e6e9e3;
+  --color-error: #ba1a1a;
+  --color-outline-variant: #c1c9bf;
+  --color-on-background: #191d19;
+  --color-on-secondary-fixed-variant: #4d463c;
+
+  --font-display: "Literata", serif;
+  --font-headline: "Literata", serif;
+  --font-body: "Nunito Sans", sans-serif;
+  --font-label: "Nunito Sans", sans-serif;
+  --font-display-lg: "Noto Serif", serif;
+  --font-label-md: "Public Sans", sans-serif;
+  --font-headline-lg: "Noto Serif", serif;
+  --font-body-md: "Inter", sans-serif;
+
+  --radius-default: 0.25rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.75rem;
+
+  --spacing-margin: 32px;
+  --spacing-md: 16px;
+  --spacing-sm: 8px;
+  --spacing-lg: 24px;
+  --spacing-gutter: 24px;
+  --spacing-xl: 48px;
+  --spacing-unit: 4px;
+  --spacing-xs: 4px;
+  --primary-rgb: 49, 99, 66;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+@layer base {
+  body {
+    @apply font-body bg-background text-on-background;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-headline;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+@keyframes bounce-slow {
+  0%, 100% { transform: translateY(-5%); }
+  50% { transform: translateY(0); }
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s infinite ease-in-out;
+}
+
+.label-font {
+  @apply font-label;
+}
